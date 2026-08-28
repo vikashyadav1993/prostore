@@ -17,3 +17,8 @@ export const insertProductSchema=z.object({
     price:currency,
 
 })
+
+export const signInFormSchema=z.object({
+    email:z.email('Invalid email address'),
+    password:z.string().min(6,'password must be at least 6 characters')
+})
